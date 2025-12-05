@@ -1,0 +1,16 @@
+fastapi[standard]==0.113.0
+pydantic==2.8.0
+fastapi
+fastapi[standard]
+sqlmodel
+asyncpg
+pydantic_settings
+passlib
+pyjwt
+greenlet
+bcrypt
+alembic
+requests
+bs4
+
+
